@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="3" total="4" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-13T10:21:43 IST" name="Suite" finished-at="2025-12-13T10:21:51 IST" duration-ms="7304">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidationsTest.invalidLogin()[pri:0, instance:Tests.ErrorValidationsTest@36ebc363]" name="invalidLogin" class="Tests.ErrorValidationsTest"/>
+      </group> <!-- ErrorHandling -->
+    </groups>
+    <test started-at="2025-12-13T10:21:43 IST" name="Submit Order Test" finished-at="2025-12-13T10:21:43 IST" duration-ms="14">
+    </test> <!-- Submit Order Test -->
+    <test started-at="2025-12-13T10:21:43 IST" name="Error Validations Test" finished-at="2025-12-13T10:21:51 IST" duration-ms="7304">
+      <class name="Tests.ErrorValidationsTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:Tests.ErrorValidationsTest@36ebc363]" started-at="2025-12-13T10:21:43 IST" name="launchBrowser" finished-at="2025-12-13T10:21:49 IST" duration-ms="5958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="invalidLogin()[pri:0, instance:Tests.ErrorValidationsTest@36ebc363]" started-at="2025-12-13T10:21:49 IST" name="invalidLogin" finished-at="2025-12-13T10:21:50 IST" duration-ms="1166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLogin -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:Tests.ErrorValidationsTest@36ebc363]" started-at="2025-12-13T10:21:50 IST" name="closeBrowser" finished-at="2025-12-13T10:21:50 IST" duration-ms="108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- Tests.ErrorValidationsTest -->
+    </test> <!-- Error Validations Test -->
+  </suite> <!-- Suite -->
+</testng-results>
